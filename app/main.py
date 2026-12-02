@@ -8,7 +8,6 @@ from app.routers import auth, orders, products
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    # Creates tables on first run. For production, use Alembic migrations instead.
     Base.metadata.create_all(bind=engine)
     yield
 
