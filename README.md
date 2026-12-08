@@ -92,7 +92,6 @@ curl -X POST localhost:8000/products -H "Authorization: Bearer $TOKEN" -H "Conte
 curl -X POST localhost:8000/orders -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
   -d '{"items":[{"product_id":1,"quantity":2}]}'
 ```
-# This is not required #
 
 ## Testing
 
